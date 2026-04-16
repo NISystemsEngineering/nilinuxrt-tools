@@ -25,7 +25,7 @@ NI Linux RT is a stripped-back, real-time Linux distribution. It ships with a mi
 | `tmux` | Modern multiplexer with split panes, windows, and persistent sessions |
 | `mc` | Midnight Commander — dual-pane terminal file manager |
 | `htop` | Interactive process and resource monitor with colour display |
-| `python3` | Python 3 interpreter — run and test scripts directly on the cRIO |
+| `python3-pip` | Python package manager — install Python libraries directly on the cRIO |
 
 ---
 

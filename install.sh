@@ -14,7 +14,7 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 # Type "file" = copy from script dir to $HOME; type "pkg" = opkg install.
 # ---------------------------------------------------------------------------
 
-ITEMS=(.bashrc .nanorc nano geany screen rsync tmux mc htop python3)
+ITEMS=(.bashrc .nanorc nano geany screen rsync tmux mc htop python3-pip)
 
 declare -A ITEM_TYPE
 ITEM_TYPE[.bashrc]=file
@@ -26,7 +26,7 @@ ITEM_TYPE[rsync]=pkg
 ITEM_TYPE[tmux]=pkg
 ITEM_TYPE[mc]=pkg
 ITEM_TYPE[htop]=pkg
-ITEM_TYPE[python3]=pkg
+ITEM_TYPE[python3-pip]=pkg
 
 declare -A ITEM_DESC
 ITEM_DESC[.bashrc]="Locale, colour prompt, tab completion improvements, history search, and common aliases"
@@ -38,7 +38,7 @@ ITEM_DESC[rsync]="Fast file sync, transfers only changed bytes over the network"
 ITEM_DESC[tmux]="Modern multiplexer with split panes, windows, and persistent sessions"
 ITEM_DESC[mc]="Midnight Commander — dual-pane terminal file manager"
 ITEM_DESC[htop]="Interactive process and resource monitor with colour display"
-ITEM_DESC[python3]="Python 3 interpreter — run and test scripts directly on the cRIO"
+ITEM_DESC[python3-pip]="Python package manager — install Python libraries directly on the cRIO"
 
 # ---------------------------------------------------------------------------
 # Pre-select items: deselect anything already up to date / already installed
