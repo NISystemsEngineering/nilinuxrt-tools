@@ -1,0 +1,29 @@
+## ~/.nanorc
+## Nano configuration for nilinuxrt (NI Linux RT / cRIO)
+
+# ---------------------------------------------------------------------------
+# Editor behaviour
+# ---------------------------------------------------------------------------
+
+set autoindent          # copy indentation from the previous line
+set tabsize 4           # display tabs as 4 columns wide
+set tabstospaces        # insert spaces when Tab is pressed (Python-safe)
+set linenumbers         # show line numbers in left gutter (nano 2.7+)
+set constantshow        # show cursor line/col in status bar at all times
+set softwrap            # wrap long lines visually; don't truncate
+set historylog          # persist search/replace history between sessions
+set positionlog         # reopen files at last cursor position (nano 4.0+)
+
+# set nohelp            # hide the 2-row shortcut bar (Meta-X to toggle back)
+# set mouse             # enable mouse — leave off; interferes with terminal
+#                       # copy/paste over SSH/serial
+
+# ---------------------------------------------------------------------------
+# Syntax highlighting
+# ---------------------------------------------------------------------------
+
+# Load all bundled syntax definitions
+include "/usr/share/nano/*.nanorc"
+
+# Load extra syntax definitions (Ada, Fortran, Haskell, etc.)
+include "/usr/share/nano/extra/*.nanorc"
